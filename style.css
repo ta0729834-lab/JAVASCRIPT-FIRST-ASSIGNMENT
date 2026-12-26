@@ -1,0 +1,25 @@
+.color{
+    background:rgb(30, 26, 27);
+    border: none;
+}
+div{
+    background-image: url(images\ 2.jpg);
+    width: 100%;
+height: auto;
+}
+button{
+    color: aliceblue;
+}
+.background{
+    color: rgb(12, 13, 15);
+}
+.new{
+    background-color: black;
+    color: rgb(192, 134, 137);
+}
+.good{
+    color: black;
+}
+.asthetic{
+    color: rgb(169, 112, 112);
+}
